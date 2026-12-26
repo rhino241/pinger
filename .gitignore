@@ -1,3 +1,15 @@
+# build output
+build/
 *.exe
-*.o
 *.obj
+*.o
+*.pdb
+*.ilk
+*.res
+
+# editor / OS
+.vs/
+.vscode/
+*.user
+.DS_Store
+Thumbs.db
